@@ -1,0 +1,14 @@
+{
+  "name": "FANOGram",
+  "short_name": "FANOGram",
+  "description": "FANOGram: fast, secure messaging. Chats, groups, channels, stories and more.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2AABEE",
+  "icons": [
+    { "src": "assets/fanogram-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/fanogram-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
