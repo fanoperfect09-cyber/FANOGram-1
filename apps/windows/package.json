@@ -1,0 +1,54 @@
+{
+  "name": "fanogram-desktop",
+  "productName": "FANOGram",
+  "version": "4.5.0",
+  "description": "FANOGram pour ordinateur",
+  "main": "main.js",
+  "author": "FANOGram",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.fanogram.app.desktop",
+    "productName": "FANOGram",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "offline.html",
+      "package.json",
+      "build/icon.png"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "afterPack": "afterPack.js",
+    "portable": {
+      "artifactName": "FANOGram-Portable-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
